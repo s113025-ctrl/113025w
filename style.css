@@ -1,0 +1,30 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #4a4a4a;
+}
+
+.info-container {
+    margin-bottom: 20px;
+    font-size: 1.2em;
+}
+
+#steps-left {
+    font-weight: bold;
+    color: #d9534f;
+}
+
+canvas {
+    background-color: #fff;
+    border: 2px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: block;
+    margin: 0 auto;
+}
